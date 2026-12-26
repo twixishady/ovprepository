@@ -1,0 +1,5 @@
+User-agent: *
+Disallow: /cart/
+Disallow: /filter/
+
+Sitemap: https://techstore-dv.ru/sitemap.xml
